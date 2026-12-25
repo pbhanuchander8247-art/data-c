@@ -1,0 +1,6 @@
+{
+  "name": "TidyFrame",
+  "description": "Browser-based Python Pandas data cleaning engine powered by Pyodide. Upload CSV, Excel, or JSON files, apply automated or interactive transformations, compare before and after diffs, and export cleaned datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
